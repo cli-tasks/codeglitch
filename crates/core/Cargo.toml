@@ -1,0 +1,12 @@
+[package]
+name = "codeglitch-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Tokens y semilla determinista para codeglitch (re-export de codetune-core)."
+
+[dependencies]
+codetune-core = { workspace = true }
+blake3 = { workspace = true }
+serde = { workspace = true }
