@@ -8,6 +8,11 @@ edition = "2021"
 rust-version = "1.85"
 license = "MIT OR Apache-2.0"
 description = "Arte generativo determinista desde código fuente."
+repository = "https://github.com/muisdev/codeglitch"
+homepage = "https://github.com/muisdev/codeglitch"
+readme = "README.md"
+keywords = ["generative-art", "svg", "png", "code", "cli"]
+categories = ["command-line-utilities", "multimedia::images"]
 
 [workspace.dependencies]
 serde = { version = "1", features = ["derive"] }

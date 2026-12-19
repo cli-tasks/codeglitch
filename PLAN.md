@@ -8,7 +8,7 @@
 
 CodeGlitch convierte código fuente en **arte generativo**: composiciones SVG/PNG deterministas donde cada token aporta forma, color, posición y repetición. Misma entrada + misma semilla ⇒ misma imagen. Sin IA, sin red, sin ejecutar el código. El hermano visual de codetune: misma tubería de tokenización, otro medio de salida.
 
-## 2. Estado actual (2026-12-12)
+## 2. Estado actual (2026-12-19, verificado)
 
 | Componente | Estado |
 |---|---|
@@ -19,7 +19,7 @@ CodeGlitch convierte código fuente en **arte generativo**: composiciones SVG/PN
 | `codeglitch-render-svg` | ✅ Completo |
 | `codeglitch-render-png` (resvg, byte-determinista) | ✅ Completo |
 | CLI `render --format svg|png`, `styles`, `gallery` (contact-sheet SVG/PNG, estilo `mix`) | ✅ Completo |
-| Tests (17 pasando) | ✅ Completo |
+| Tests (20 pasando) | ✅ Completo |
 | README.md | ✅ Completo |
 | Servidor + Web | ⏳ Fase 2 |
 
@@ -76,9 +76,9 @@ Crates: `core`, `scene`, `render-svg`, `render-png`, `cli`, `server`.
 - [x] **T009** CLI `render` + `styles` con flags `--style/--seed/--size/-o`
 - [x] **T010** `codeglitch styles` funcional
 - [x] **T012** Tests de integración CLI (5 tests)
-- [ ] **T007** `render-png`: resvg → PNG
-- [ ] **T008** 3 estilos más: topographic, stained-glass, circuit
-- [ ] **T011** `codeglitch gallery <dir>`
+- [x] **T007** `render-png`: resvg → PNG
+- [x] **T008** 3 estilos más: topographic, stained-glass, circuit
+- [x] **T011** `codeglitch gallery <dir>`
 
 ### 📋 Fase 2 — Web
 - [ ] **T013** Servidor Axum (`POST /api/render` → SVG/PNG)
@@ -87,8 +87,8 @@ Crates: `core`, `scene`, `render-svg`, `render-png`, `cli`, `server`.
 
 ### 📋 Fase 3 — Polish
 - [ ] **T016** Poster mode (A3 300 DPI)
-- [ ] **T017** README + docs + ejemplos
-- [ ] **T018** `cargo clippy -D warnings`, `cargo fmt --check`
+- [x] **T017** README + docs + ejemplos
+- [x] **T018** `cargo clippy -D warnings`, `cargo fmt --check` (verificado 2026-12-19)
 
 ## 8. Stack
 
@@ -139,11 +139,11 @@ codeglitch/
 
 ## 11. Definition of Done (v0.1.0)
 
-- [ ] Render determinista (hash estable entre ejecuciones)
+- [x] Render determinista (hash estable entre ejecuciones)
 - [ ] 4 estilos con calidad "colgable en pared"
 - [ ] SVG + PNG válidos, < 100 ms render local
-- [ ] CLI funcional: `render`, `styles`, `gallery`
-- [ ] `cargo test` ≥ 8 tests, clippy limpio
+- [x] CLI funcional: `render`, `styles`, `gallery`
+- [x] `cargo test` ≥ 8 tests, clippy limpio
 
 ## 12. Riesgos
 
